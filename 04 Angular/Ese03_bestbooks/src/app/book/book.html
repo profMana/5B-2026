@@ -1,0 +1,11 @@
+<td class="cell">{{book.author}}</td>
+<td class="cell clickable-cell" 
+    title="Elimina" 
+    (click)="onTitleClick()"> {{book.title}}</td>
+<td class="cell">{{book.country}}</td>
+<td class="cell" 
+    [ngClass]="{'ancient-book': book.year < 1800}">{{book.year}}
+</td>
+@if (showPages) {
+    <td class="cell">{{book.pages}}</td>
+}

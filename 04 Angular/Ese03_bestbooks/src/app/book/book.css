@@ -1,0 +1,29 @@
+:host {
+  background-color: #f9f9f9;
+  transition: background-color 0.2s;
+}
+
+:host:hover {
+  background-color: #f1f1f1;
+}
+
+.cell {
+  padding: 11px 14px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+}
+
+.clickable-cell {
+  cursor: pointer;
+}
+
+.clickable-cell:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+.ancient-book {
+  font-style: italic;
+  text-decoration: underline;
+}

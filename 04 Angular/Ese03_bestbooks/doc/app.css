@@ -1,0 +1,24 @@
+:host {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+  display: block;
+}
+
+.toolbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  background-color: #1976d2;
+  color: white;
+  font-weight: 600;
+  padding: 0 24px;
+  font-size: 18px;
+}
+
+.content {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+

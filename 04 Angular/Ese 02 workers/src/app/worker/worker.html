@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div class="worker">
     <span class="worker-icon"><!-- ICONA --></span>
     <div class="details">
@@ -9,5 +10,27 @@
     </button>
     <button class="delete" type="button">
         <!-- ELIMINAZIONE -->
+=======
+<div class="worker" [ngStyle]="getStyle(currentWorker)">
+    <span class="worker-icon">{{ currentWorker.icon }}</span>
+    <div class="details">
+        <h3>{{currentWorker.nome}} {{currentWorker.cognome}}</h3>
+        <p>{{currentWorker.mestiere}} - {{currentWorker.anniEsperienza}} anni esperienza</p>
+    </div>
+    <button class="status" type="button" (click)="updateStatus()" 
+            [ngClass]="currentWorker.disponibile ? 'disponibile' : 'non-disponibile'">
+        <!-- DISPONIBILE -->
+        @if(currentWorker.disponibile)
+        {
+            Disponibile
+        }  
+        @else { Non disponibile }
+    </button>
+    <button class="delete" type="button" (click)="deleteWorker()"
+            [attr.aria-label]="'Elimina ' + currentWorker.nome + ' ' + currentWorker.cognome"
+            [title]="'Elimina ' + currentWorker.nome + ' ' + currentWorker.cognome">
+        <!-- ELIMINAZIONE -->
+         Elimina
+>>>>>>> 6b72b08cca5f935e86f8f9738b8202181461fdde
     </button>
 </div>

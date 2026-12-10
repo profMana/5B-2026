@@ -3,11 +3,19 @@
         <!-- INSERIMENTO NUOVO LAVORATORO -->
         <div class="field">
             <label for="txtNome">Nome</label>
+<<<<<<< HEAD
             <input type="text" name="txtNome" id="txtNome" [(ngModel)]="nome" />
         </div>
         <div class="field">
             <label for="txtCognome">Cognome</label>
             <input type="text" name="txtCognome" id="txtCognome" [(ngModel)]="cognome" />
+=======
+            <input type="text" name="txtNome" id="txtNome" [(ngModel)]="nome" required minlength="2" />
+        </div>
+        <div class="field">
+            <label for="txtCognome">Cognome</label>
+            <input type="text" name="txtCognome" id="txtCognome" [(ngModel)]="cognome" required minlength="2" />
+>>>>>>> 6b72b08cca5f935e86f8f9738b8202181461fdde
         </div>
         <div class="field">
             <label for="lstMestiere">Mestiere</label>
@@ -27,7 +35,11 @@
                             [(ngModel)]="disponibile" />
             <span>Disponibile</span>
         </label>
+<<<<<<< HEAD
         <button class="add" type="button">
+=======
+        <button class="add" type="button" (click) = "addWorker()">
+>>>>>>> 6b72b08cca5f935e86f8f9738b8202181461fdde
             Aggiungi Lavoratore
         </button>
     </form>
@@ -35,9 +47,28 @@
     <!-- VISUALIZZAZIONE ELENCO LAVORATORI CARICATI -->
     <div class="list-heading">
         <h2>Lavoratori registrati</h2>
+<<<<<<< HEAD
         <span class="count">***</span>
     </div>
     <div class="worker-list">
 
+=======
+        <span class="count">{{workers.length}} lavoratori</span>
+    </div>
+    <div class="worker-list">
+        @for(worker of workers; track worker; let index = $index)
+        {
+            <div class="worker-row">
+                <span class="index">{{ (index+1).toString()}}</span>
+                <app-worker 
+                [currentWorker]="worker" 
+                (deleteWorkerEvent) = "onDeleteWorker($event)">
+                </app-worker>
+            </div>
+        }
+        @empty {
+            <p class="empty">Nessun lavoratore nell'anagrafica</p>
+        }
+>>>>>>> 6b72b08cca5f935e86f8f9738b8202181461fdde
     </div>
 </section>

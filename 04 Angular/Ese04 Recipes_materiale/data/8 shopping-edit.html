@@ -1,0 +1,29 @@
+<div class="row g-3 mt-2 mb-3">
+  <div class="col-sm-5">
+    <label for="txtName" class="form-label">Name</label>
+    <input id="txtName" type="text" class="form-control" [(ngModel)]="name">
+  </div>
+  <div class="col-sm-3 col-md-2">
+    <label for="txtAmount" class="form-label">Amount</label>
+    <input id="txtAmount" type="number" class="form-control" [(ngModel)]="amount">
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-12 d-flex gap-2">
+    <button 
+      type="button" 
+      class="btn btn-success" 
+      (click)="onSubmit()"
+      [disabled]="!name().trim() || !amount() || amount()! <= 0">
+      Add
+    </button>
+    <button 
+      type="button" 
+      class="btn btn-primary" 
+      (click)="onClear()">
+      Clear
+    </button>
+  </div>
+</div>
+

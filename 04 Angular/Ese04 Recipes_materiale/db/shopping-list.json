@@ -1,0 +1,19 @@
+  
+[
+    {
+      "name": "Apples",
+      "amount": 20
+    },
+    {
+      "name": "Tomatoes",
+      "amount": 40
+    },
+	{
+      "name": "Potatoes",
+      "amount": 100
+    },
+	{
+      "name": "Peppers",
+      "amount": 40
+    }
+]

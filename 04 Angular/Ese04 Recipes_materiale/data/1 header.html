@@ -1,0 +1,33 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-secondary-subtle border-bottom shadow-sm py-3 mb-4">
+  <div class="container">
+    
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold fs-4 tracking-tight">
+      Recipe Book
+    </a>
+
+    <!-- Burger Button -->
+    <button 
+      class="navbar-toggler border-0 shadow-none" 
+      type="button" 
+      (click)="onBurgerClick()">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Contenuto collassabile -->
+    <div 
+      class="navbar-collapse" 
+      [class.collapse]="collapsed()"
+      (window:resize)="onResize()">
+      <ul class="navbar-nav me-auto ms-lg-4 gap-lg-3 mt-2 mt-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active fw-semibold">Recipes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link">Shopping List</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>

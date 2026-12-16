@@ -4,7 +4,7 @@ import dotenv from "dotenv"
 dotenv.config({ path: ".env" })
 
 const DBNAME = process.env.DBNAME
-const CONNECTION_STRING = process.env.CONNECTION_STRING_LOCAL!
+const CONNECTION_STRING = process.env.CONNECTION_STRING!
 
 export interface CustomError extends Error {
     status: number

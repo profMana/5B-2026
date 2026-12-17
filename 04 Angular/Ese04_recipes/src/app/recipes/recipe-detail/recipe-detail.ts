@@ -1,16 +1,16 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-recipe-detail',
   imports: [],
   templateUrl: './recipe-detail.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './recipe-detail.css',
 })
-export class RecipeDetail 
-{
-  onToggleDropdown(){}
-  dropdownOpen(){}
-  onAddToShoppingList(){}
-  onEditRecipe(){}
-  onDeleteRecipe(){}
+export class RecipeDetail {
+  onToggleDropdown() {}
+  dropdownOpen() {}
+  onAddToShoppingList() {}
+  onEditRecipe() {}
+  onDeleteRecipe() {}
 }

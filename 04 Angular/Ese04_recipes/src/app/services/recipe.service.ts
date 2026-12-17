@@ -1,6 +1,7 @@
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 
-@Injectable({
-  providedIn: 'root',
-})
-export class RecipeService {}
+@Service()
+export class RecipeService 
+{
+    
+}

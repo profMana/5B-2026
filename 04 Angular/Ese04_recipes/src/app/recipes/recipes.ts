@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
+import { RecipeDetail } from './recipe-detail/recipe-detail';
+import { RecipeList } from './recipe-list/recipe-list';
 
 @Component({
   selector: 'app-recipes',
-  imports: [],
+  imports: [RecipeDetail, RecipeList],
   templateUrl: './recipes.html',
   styleUrl: './recipes.css',
 })

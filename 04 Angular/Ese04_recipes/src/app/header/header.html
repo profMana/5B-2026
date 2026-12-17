@@ -2,7 +2,7 @@
   <div class="container">
     
     <!-- Brand -->
-    <a class="navbar-brand fw-bold fs-4 tracking-tight">
+    <a class="navbar-brand fw-bold fs-4 tracking-tight" routerLink="/">
       Recipe Book
     </a>
 
@@ -21,10 +21,10 @@
       (window:resize)="onResize()">
       <ul class="navbar-nav me-auto ms-lg-4 gap-lg-3 mt-2 mt-lg-0">
         <li class="nav-item">
-          <a class="nav-link active fw-semibold">Recipes</a>
+          <a class="nav-link" routerLink="/recipes" routerLinkActive="active fw-semibold">Recipes</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link">Shopping List</a>
+          <a class="nav-link" routerLink="/shopping-list" routerLinkActive="active fw-semibold">Shopping List</a>
         </li>
       </ul>
     </div>
